@@ -32,3 +32,10 @@ Check the Run as administrator option
 Launch the application via shortcut to start it as an administrator!
 
 NOTE: It is advisable to start the application automatically when the computer starts.
+
+Instructions:
+I just published AntiGithub, a backup and maintenance software for the source code of software projects, which synchronizes and merges the code automatically and perfectly.
+Operation: All programmers working on the same projects must install the application, and set it to start automatically, and set it up with a shared GIT directory on the network (for example, GIT can be a pen drive connected to the router, and visible to all). The GIT directory can also be exposed externally for those who work remotely, by setting the VPN server features of your router and connecting to it with the VPN.
+NOTES: Never manually copy files to the shared git directory, the software will do it when needed.
+The parts of the code that cannot be compiled yet will not be included in the merge so that no developer can end up with projects that cannot be compiled due to work in progress by other colleagues!
+Easy and intuitive! There is no button to press, there are no Push and Pull, everything is automatic!
