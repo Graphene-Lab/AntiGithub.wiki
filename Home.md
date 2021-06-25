@@ -3,7 +3,7 @@ It is a simple and intuitive program to synchronize the code of projects maintai
 Synchronization happens automatically, and the merge is perfect! No more lost files.
 The program must be run in administrator mode because it tries to save space when possible: The version history makes use of hardware links on the disk for the unchanged code parts, this functionality on windows works only in administrator mode.
 The solution consists of 3 projects:
-1) AntiGit (the quore of the program, the library that does it all!)
+1) AntiGit (the heart of the program, the library that does it all!)
 2) AntiGitConsole (you can run the application in console mode, without the graphical interface)
 3) BackupCreator (the version of the program with the graphic interface, only for Windows systems).
 BackupCreator adds an icon at the bottom right in the TaskBar, double click the mouse to open the graphical interface.
