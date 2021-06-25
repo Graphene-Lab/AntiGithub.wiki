@@ -15,5 +15,20 @@ There is no button to press, Push or Pull to perform, everything will be synchro
 Setting:
 The SOURCE directory is the one with the files to keep (your projects and your solutions must be here), in the TARGET directory the daily backups will be saved, the GIT directory is a remote directory accessible to all those who work on the same source files, for example, the git directory can correspond to a disk of network or to the address of a pen drive connected to the router, in this directory AntiGit will create a synchronized version of the source in real time.
 
-Note:
-We recommend that you start BackupCreator or AntiGitConsole automatically when you computer start!
+Automatically synchronize your projects and solutions with other developers.
+Automatic merge always perfect!
+Automatic daily backup of the code.
+On windows the graphical interface opens by clicking on the application icon at the bottom right of the taskbar.
+The application must be run in administrator mode!
+Right-click the app shortcut and select Properties.
+
+How to start the application with administrator privileges:
+
+Create a shortcut to the application (.exe)
+Right click and open the properties for the shortcut.
+Click on the Shortcut tab.
+Click the Advanced button.
+Check the Run as administrator option
+Launch the application via shortcut to start it as an administrator!
+
+NOTE: It is advisable to start the application automatically when the computer starts.
