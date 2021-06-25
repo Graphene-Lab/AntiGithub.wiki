@@ -1,0 +1,19 @@
+Easy and powerful software for source code maintenance and backup!
+It is a simple and intuitive program to synchronize the code of projects maintained by multiple developers.
+Synchronization happens automatically, and the merge is perfect! No more lost files.
+The program must be run in administrator mode because it tries to save space when possible: The version history makes use of hardware links on the disk for the unchanged code parts, this functionality on windows works only in administrator mode.
+The solution consists of 3 projects:
+1) AntiGit (the quore of the program, the library that does it all!)
+2) AntiGitConsole (you can run the application in console mode, without the graphical interface)
+3) BackupCreator (the version of the program with the graphic interface, only for Windows systems).
+BackupCreator adds an icon at the bottom right in the TaskBar, double click the mouse to open the graphical interface.
+BackupCreator and AntiGitConsole are the same application, the first with a graphical interface and the second in terminal mode.
+
+Usage: When developers modify the code, for example through Visual Studio, BackupCreator or AntiGitConsole it must be running, and it must be launched in administrator mode!
+There is no button to press, Push or Pull to perform, everything will be synchronized and the merge will be perfect! Everything is very easy! Now you can scrap github!
+
+Setting:
+The SOURCE directory is the one with the files to keep (your projects and your solutions must be here), in the TARGET directory the daily backups will be saved, the GIT directory is a remote directory accessible to all those who work on the same source files, for example, the git directory can correspond to a disk of network or to the address of a pen drive connected to the router, in this directory AntiGit will create a synchronized version of the source in real time.
+
+Note:
+We recommend that you start BackupCreator or AntiGitConsole automatically when you computer start!
